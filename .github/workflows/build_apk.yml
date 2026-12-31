@@ -37,6 +37,10 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: railway-substation-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+             - name: Generate Android files if missing
+     run: |
+       cp lib/main.dart main_backup.dart
+       flutter create --platforms=android .
+       mv main_backup.dart lib/main.dart
+       
           
