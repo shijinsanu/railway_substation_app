@@ -38,9 +38,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
       - name: Generate Android files if missing
-     run: |
-       cp lib/main.dart main_backup.dart
-       flutter create --platforms=android .
-       mv main_backup.dart lib/main.dart
+     run: |cp lib/main.dart main_backup.dart
+          flutter create --platforms=android .
+          mv main_backup.dart lib/main.dart
        
           
