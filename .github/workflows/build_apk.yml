@@ -37,7 +37,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-             - name: Generate Android files if missing
+      - name: Generate Android files if missing
      run: |
        cp lib/main.dart main_backup.dart
        flutter create --platforms=android .
